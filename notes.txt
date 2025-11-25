@@ -1,0 +1,2 @@
+change the model to an openai model
+get the openai key and put it in .env
